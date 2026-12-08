@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Guide CI/CD et K3s
+  structure:
+    - type: section
+      key: documentation
+      title: Documentation
+      path: documentation
+      children:
+        - type: space
+          key: guide-ci-cd-k3s
+          title: Guide CI/CD et K3s
+          path: guide
+          default: true
+          content:
+            directory: ./
+            language: fr
