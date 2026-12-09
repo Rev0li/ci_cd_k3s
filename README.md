@@ -17,15 +17,17 @@ l'environnement cible.
 2. Lire le chapitre [Architecture et prérequis](architecture-et-prerequis.md),
    puis celui sur les [dépôts Git et le registre d'images](depots-git-et-registre.md).
    Les chapitres suivants seront rédigés et validés progressivement.
-3. Pour chaque installation, vérifier les prérequis, les versions compatibles,
+3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
+   parcours prévus et l'avancement de leur rédaction.
+4. Pour chaque installation, vérifier les prérequis, les versions compatibles,
    les réglages à adapter et les étapes de validation.
 
 ## Périmètre envisagé
 
 Le guide abordera notamment les dépôts Git, Jenkins, Vault, Keycloak, K3s,
-Helm, Argo CD, le déploiement GitOps, cert-manager et Prometheus. D'autres
-produits pourront être mentionnés à titre d'exemple lorsque leur rôle dans la
-chaîne le nécessite.
+Helm, Terraform, Ansible, Argo CD, le déploiement GitOps, cert-manager,
+Prometheus et Grafana. D'autres produits pourront être mentionnés à titre
+d'exemple lorsque leur rôle dans la chaîne le nécessite.
 
 Une installation de démonstration n'est pas automatiquement adaptée à la
 production : les choix de sécurité, de disponibilité, de sauvegarde et de
