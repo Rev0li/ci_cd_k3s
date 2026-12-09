@@ -17,7 +17,8 @@ l'environnement cible.
 2. Lire le chapitre [Architecture et prérequis](architecture-et-prerequis.md),
    puis ceux sur les [dépôts Git et le registre d'images](depots-git-et-registre.md)
    et les [identités et secrets](identites-et-secrets.md), puis
-   [l'intégration continue avec Jenkins](integration-continue-jenkins.md).
+   [l'intégration continue avec Jenkins](integration-continue-jenkins.md) et
+   [l'automatisation avec Terraform et Ansible](infrastructure-terraform-ansible.md).
    Les chapitres suivants seront rédigés et validés progressivement.
 3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
    parcours prévus et l'avancement de leur rédaction.
