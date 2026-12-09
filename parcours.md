@@ -19,7 +19,7 @@ Préparer un dépôt de code, un dépôt de configuration GitOps et un registre
 d'images. Définir les accès nécessaires ainsi qu'une stratégie de versions
 et d'images immuables.
 
-## 3. Gérer les identités et les secrets
+## 3. [Gérer les identités et les secrets](identites-et-secrets.md)
 
 Présenter le rôle d'un fournisseur d'identité tel que Keycloak et d'un coffre
 de secrets tel que Vault. Définir les méthodes d'authentification, les droits

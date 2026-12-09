@@ -15,8 +15,9 @@ l'environnement cible.
 1. Consulter le [parcours de mise en place](parcours.md) pour comprendre
    l'ordre proposé et les dépendances entre les étapes.
 2. Lire le chapitre [Architecture et prérequis](architecture-et-prerequis.md),
-   puis celui sur les [dépôts Git et le registre d'images](depots-git-et-registre.md).
-   Les chapitres suivants seront rédigés et validés progressivement.
+   puis ceux sur les [dépôts Git et le registre d'images](depots-git-et-registre.md)
+   et les [identités et secrets](identites-et-secrets.md). Les chapitres
+   suivants seront rédigés et validés progressivement.
 3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
    parcours prévus et l'avancement de leur rédaction.
 4. Pour chaque installation, vérifier les prérequis, les versions compatibles,
@@ -35,8 +36,8 @@ reprise devront être examinés pour chaque environnement.
 
 ## État du guide
 
-Le guide contient une page d'accueil, un parcours et les deux premiers
-chapitres. Les chapitres suivants et les procédures détaillées seront repris
+Le guide contient une page d'accueil, un parcours et les premiers chapitres.
+Les chapitres suivants et les procédures détaillées seront repris
 et généralisés à partir de la documentation existante, puis relus étape par
 étape.
 
