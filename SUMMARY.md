@@ -5,3 +5,4 @@
 * [Feuille de route](feuille-de-route.md)
 * [Architecture et prérequis](architecture-et-prerequis.md)
 * [Dépôts Git et registre d'images](depots-git-et-registre.md)
+* [Identités et secrets](identites-et-secrets.md)

@@ -23,9 +23,9 @@ choix à effectuer.
 
 | Sujet | État |
 | --- | --- |
-| [Architecture et prérequis](architecture-et-prerequis.md) | À relire |
+| [Architecture et prérequis](architecture-et-prerequis.md) | Validé |
 | [Dépôts Git et registre d'images](depots-git-et-registre.md) | Validé |
-| Identités et secrets : principes, Keycloak et Vault | À rédiger |
+| [Identités et secrets : principes, Keycloak et Vault](identites-et-secrets.md) | À relire |
 | Intégration continue et Jenkins | À rédiger |
 | Infrastructure et automatisation : Terraform et Ansible | À rédiger |
 | Kubernetes, K3s et Helm | À rédiger |
