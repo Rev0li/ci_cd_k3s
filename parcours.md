@@ -25,7 +25,7 @@ Présenter le rôle d'un fournisseur d'identité tel que Keycloak et d'un coffre
 de secrets tel que Vault. Définir les méthodes d'authentification, les droits
 minimaux, le stockage des secrets et les procédures de reprise.
 
-## 4. Mettre en place l'intégration continue
+## 4. [Mettre en place l'intégration continue](integration-continue-jenkins.md)
 
 Installer et configurer Jenkins, puis construire un pipeline capable de
 récupérer du code, d'exécuter les vérifications nécessaires et de produire
