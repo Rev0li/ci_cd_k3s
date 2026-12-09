@@ -13,7 +13,7 @@ Définir l'objectif, les environnements, les flux entre composants et les
 responsabilités de chacun. Identifier les machines, les accès réseau, les
 ressources, le DNS, les certificats et les exigences de sécurité.
 
-## 2. Organiser les dépôts et les images
+## 2. [Organiser les dépôts et les images](depots-git-et-registre.md)
 
 Préparer un dépôt de code, un dépôt de configuration GitOps et un registre
 d'images. Définir les accès nécessaires ainsi qu'une stratégie de versions

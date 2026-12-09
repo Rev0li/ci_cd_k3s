@@ -15,8 +15,8 @@ l'environnement cible.
 1. Consulter le [parcours de mise en place](parcours.md) pour comprendre
    l'ordre proposé et les dépendances entre les étapes.
 2. Lire le chapitre [Architecture et prérequis](architecture-et-prerequis.md),
-   puis les chapitres par technologie, qui seront rédigés et validés
-   progressivement.
+   puis celui sur les [dépôts Git et le registre d'images](depots-git-et-registre.md).
+   Les chapitres suivants seront rédigés et validés progressivement.
 3. Pour chaque installation, vérifier les prérequis, les versions compatibles,
    les réglages à adapter et les étapes de validation.
 
@@ -33,11 +33,10 @@ reprise devront être examinés pour chaque environnement.
 
 ## État du guide
 
-Cette première étape fournit une page d'accueil, un sommaire, un parcours et
-un chapitre d'introduction. Les chapitres techniques, les commandes
-d'installation et la publication dans GitBook restent à réaliser. Le contenu
-sera repris et généralisé à partir de la documentation existante, puis relu
-étape par étape.
+Le guide contient une page d'accueil, un parcours et les deux premiers
+chapitres. Les chapitres suivants et les procédures détaillées seront repris
+et généralisés à partir de la documentation existante, puis relus étape par
+étape.
 
 Ne pas ajouter de mots de passe, jetons, clés privées ou autres secrets à la
 documentation ; utiliser des valeurs fictives et des paramètres à renseigner.
