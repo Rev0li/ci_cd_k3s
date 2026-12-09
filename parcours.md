@@ -31,6 +31,10 @@ Installer et configurer Jenkins, puis construire un pipeline capable de
 récupérer du code, d'exécuter les vérifications nécessaires et de produire
 une image. Décrire le déclenchement et la publication dans le registre.
 
+Avant de préparer les machines, découvrir les possibilités
+d'[automatisation de l'infrastructure avec Terraform et Ansible](infrastructure-terraform-ansible.md).
+Ces outils restent facultatifs selon l'environnement.
+
 ## 5. Installer et valider Kubernetes
 
 Préparer les machines, installer K3s et vérifier le fonctionnement des nœuds,
