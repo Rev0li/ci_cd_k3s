@@ -3,3 +3,4 @@
 * [Accueil](README.md)
 * [Parcours de mise en place](parcours.md)
 * [Architecture et prérequis](architecture-et-prerequis.md)
+* [Dépôts Git et registre d'images](depots-git-et-registre.md)
