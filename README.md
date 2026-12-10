@@ -26,7 +26,8 @@ l'environnement cible.
    Les chapitres suivants seront rédigés et validés progressivement.
 3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
    parcours prévus et l'avancement de leur rédaction.
-4. Pour chaque installation, vérifier les prérequis, les versions compatibles,
+4. Commencer le parcours technique par la [préparation des VM Linux](preparer-vm-linux.md).
+   Pour chaque installation, vérifier les prérequis, les versions compatibles,
    les réglages à adapter et les étapes de validation.
 
 ## Périmètre envisagé

@@ -40,6 +40,7 @@ d'administrer la plateforme.
 
 | Sujet | État |
 | --- | --- |
+| [Préparer et vérifier les VM Linux](preparer-vm-linux.md) | À relire |
 | Préparer l'infrastructure avec Terraform et les machines avec Ansible | À rédiger |
 | Installer et configurer Jenkins et un registre d'images | À rédiger |
 | Installer et valider K3s, le réseau et le stockage | À rédiger |
