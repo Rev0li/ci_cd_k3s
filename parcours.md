@@ -35,7 +35,7 @@ Avant de préparer les machines, découvrir les possibilités
 d'[automatisation de l'infrastructure avec Terraform et Ansible](infrastructure-terraform-ansible.md).
 Ces outils restent facultatifs selon l'environnement.
 
-## 5. Installer et valider Kubernetes
+## 5. [Installer et valider Kubernetes](kubernetes-k3s-helm.md)
 
 Préparer les machines, installer K3s et vérifier le fonctionnement des nœuds,
 du réseau et du stockage. Présenter les sauvegardes et tester la restauration
