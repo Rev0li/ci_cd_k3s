@@ -19,7 +19,8 @@ l'environnement cible.
    et les [identités et secrets](identites-et-secrets.md), puis
    [l'intégration continue avec Jenkins](integration-continue-jenkins.md) et
    [l'automatisation avec Terraform et Ansible](infrastructure-terraform-ansible.md)
-   et [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md).
+   [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md), puis
+   [GitOps, Argo CD et les promotions](gitops-argocd-promotions.md).
    Les chapitres suivants seront rédigés et validés progressivement.
 3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
    parcours prévus et l'avancement de leur rédaction.
