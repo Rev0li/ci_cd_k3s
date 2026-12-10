@@ -29,8 +29,8 @@ choix à effectuer.
 | [Intégration continue et Jenkins](integration-continue-jenkins.md) | Validé |
 | [Infrastructure et automatisation : Terraform et Ansible](infrastructure-terraform-ansible.md) | Validé |
 | [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md) | Validé |
-| [GitOps, Argo CD et promotion des versions](gitops-argocd-promotions.md) | À relire |
-| Certificats et gestion des accès | À rédiger |
+| [GitOps, Argo CD et promotion des versions](gitops-argocd-promotions.md) | Validé |
+| [Certificats et gestion des accès](certificats-et-acces.md) | À relire |
 | Observabilité : métriques, Prometheus et Grafana | À rédiger |
 
 ## 2. Installer et exploiter

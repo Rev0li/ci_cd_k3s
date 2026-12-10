@@ -54,7 +54,7 @@ synchronisation par Argo CD. Définir les contrôles et les validations pour
 promouvoir une même version entre les environnements, ainsi que le retour
 arrière.
 
-## 8. Sécuriser les accès et les certificats
+## 8. [Sécuriser les accès et les certificats](certificats-et-acces.md)
 
 Décrire l'authentification et les autorisations des outils, l'injection des
 secrets, puis la gestion des certificats avec cert-manager et, si nécessaire,
