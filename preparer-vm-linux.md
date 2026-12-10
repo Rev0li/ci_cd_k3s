@@ -6,15 +6,16 @@ Cette première étape du parcours technique aide à inventorier et vérifier de
 machines virtuelles avant d'y installer les composants de la plateforme. Elle
 ne crée pas les VM et ne modifie pas leur configuration.
 
-Le fil conducteur utilise **SUSE Linux Enterprise Server (SLES) 15 SP6** et
+Le fil conducteur utilise **SUSE Linux Enterprise Server (SLES) 15 SP7** et
 des VM déjà disponibles. Les commandes ci-dessous sont destinées à être
 exécutées sur chaque VM Linux concernée, dans un terminal distant ou local.
 Certaines vérifications peuvent nécessiter les droits de l'administrateur.
 
-La documentation existante du projet d'origine porte sur **SLES 15 SP7** :
-elle ne constitue pas une validation des étapes sur SP6. Avant toute
-installation, vérifier le support et les mises à jour de la version de SLES,
-ainsi que la compatibilité des versions retenues pour les composants.
+Le choix de SP7 s'appuie sur l'expérience d'un POC réalisé avec cette version.
+Cela ne valide pas automatiquement les étapes de ce guide générique ni leur
+compatibilité avec un autre environnement. Avant toute installation, vérifier
+le support et les mises à jour de SLES, ainsi que la compatibilité des versions
+retenues pour les composants.
 
 ## 1. Définir les machines et leurs responsabilités
 
@@ -50,7 +51,7 @@ df -h
 
 | Commande | Contrôle |
 | --- | --- |
-| `cat /etc/os-release` | Vérifier le produit et sa version, notamment SLES 15 SP6. |
+| `cat /etc/os-release` | Vérifier le produit et sa version, notamment SLES 15 SP7. |
 | `hostname` | Identifier la machine ; vérifier que son nom est distinct et correspond à l'inventaire. |
 | `uname -r` | Relever la version du noyau ; vérifier sa compatibilité avant installation. |
 | `nproc` et `free -h` | Relever les CPU disponibles et la mémoire ; prévoir une marge pour le système et les services. |
@@ -139,7 +140,7 @@ l'inventaire ou les exemples versionnés.
 ## 6. Contrôles avant de poursuivre
 
 - [ ] Le rôle, le responsable et les accès de chaque VM sont documentés.
-- [ ] SLES 15 SP6, les mises à jour et la compatibilité des versions prévues
+- [ ] SLES 15 SP7, les mises à jour et la compatibilité des versions prévues
       ont été vérifiés ; les écarts sont traités.
 - [ ] CPU, mémoire, espace disque et emplacements de stockage sont suffisants
       pour les besoins retenus.
@@ -158,7 +159,7 @@ la préparation et le déploiement des composants.
 ## Limites de cette première version
 
 Les commandes sont des vérifications génériques à relire et à tester sur une
-VM de l'environnement cible ; leur exécution et la compatibilité SLES 15 SP6
+VM de l'environnement cible ; leur exécution et la compatibilité SLES 15 SP7
 n'ont pas encore été validées dans le cadre de ce guide. Ne pas publier de
 résultats contenant des adresses internes, identifiants ou autres données
 sensibles dans ce dépôt public.
