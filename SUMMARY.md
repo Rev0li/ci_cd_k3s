@@ -9,3 +9,4 @@
 * [Intégration continue et Jenkins](integration-continue-jenkins.md)
 * [Infrastructure et automatisation : Terraform et Ansible](infrastructure-terraform-ansible.md)
 * [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md)
+* [GitOps, Argo CD et promotion des versions](gitops-argocd-promotions.md)

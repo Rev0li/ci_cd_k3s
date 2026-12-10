@@ -28,8 +28,8 @@ choix à effectuer.
 | [Identités et secrets : principes, Keycloak et Vault](identites-et-secrets.md) | Validé |
 | [Intégration continue et Jenkins](integration-continue-jenkins.md) | Validé |
 | [Infrastructure et automatisation : Terraform et Ansible](infrastructure-terraform-ansible.md) | Validé |
-| [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md) | À relire |
-| GitOps, Argo CD et promotion des versions | À rédiger |
+| [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md) | Validé |
+| [GitOps, Argo CD et promotion des versions](gitops-argocd-promotions.md) | À relire |
 | Certificats et gestion des accès | À rédiger |
 | Observabilité : métriques, Prometheus et Grafana | À rédiger |
 

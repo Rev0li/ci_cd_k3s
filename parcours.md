@@ -41,13 +41,13 @@ Préparer les machines, installer K3s et vérifier le fonctionnement des nœuds,
 du réseau et du stockage. Présenter les sauvegardes et tester la restauration
 en tenant compte des limites de stockage et de disponibilité.
 
-## 6. Préparer le déploiement GitOps
+## 6. [Préparer le déploiement GitOps](gitops-argocd-promotions.md)
 
 Installer Helm et Argo CD, préparer les accès aux dépôts et configurer une
 première synchronisation. Expliquer comment les manifests et les valeurs
 propres aux environnements sont organisés, par exemple avec Kustomize.
 
-## 7. Déployer une application et gérer les promotions
+## 7. [Déployer une application et gérer les promotions](gitops-argocd-promotions.md)
 
 Relier la construction de l'image, la mise à jour du dépôt GitOps et la
 synchronisation par Argo CD. Définir les contrôles et les validations pour
