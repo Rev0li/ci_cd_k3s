@@ -8,3 +8,4 @@
 * [Identités et secrets](identites-et-secrets.md)
 * [Intégration continue et Jenkins](integration-continue-jenkins.md)
 * [Infrastructure et automatisation : Terraform et Ansible](infrastructure-terraform-ansible.md)
+* [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md)
