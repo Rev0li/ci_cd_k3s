@@ -61,7 +61,7 @@ secrets, puis la gestion des certificats avec cert-manager et, si nécessaire,
 une autorité de certification telle que Vault PKI. Ces sujets doivent être
 pris en compte dès la conception, même si leurs détails sont présentés ici.
 
-## 9. Superviser et exploiter
+## 9. [Superviser et exploiter](observabilite-prometheus-grafana.md)
 
 Installer et valider la collecte de métriques avec Prometheus, puis traiter
 les tableaux de bord et les alertes selon les besoins. Documenter les

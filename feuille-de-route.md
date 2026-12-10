@@ -30,8 +30,8 @@ choix à effectuer.
 | [Infrastructure et automatisation : Terraform et Ansible](infrastructure-terraform-ansible.md) | Validé |
 | [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md) | Validé |
 | [GitOps, Argo CD et promotion des versions](gitops-argocd-promotions.md) | Validé |
-| [Certificats et gestion des accès](certificats-et-acces.md) | À relire |
-| Observabilité : métriques, Prometheus et Grafana | À rédiger |
+| [Certificats et gestion des accès](certificats-et-acces.md) | Validé |
+| [Observabilité : métriques, Prometheus et Grafana](observabilite-prometheus-grafana.md) | À relire |
 
 ## 2. Installer et exploiter
 
