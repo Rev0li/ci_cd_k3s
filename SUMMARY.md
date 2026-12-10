@@ -11,3 +11,4 @@
 * [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md)
 * [GitOps, Argo CD et promotion des versions](gitops-argocd-promotions.md)
 * [Certificats et sécurisation des accès](certificats-et-acces.md)
+* [Observabilité : Prometheus et Grafana](observabilite-prometheus-grafana.md)

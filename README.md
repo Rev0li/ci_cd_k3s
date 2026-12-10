@@ -20,8 +20,9 @@ l'environnement cible.
    [l'intégration continue avec Jenkins](integration-continue-jenkins.md) et
    [l'automatisation avec Terraform et Ansible](infrastructure-terraform-ansible.md),
    [Kubernetes, K3s et Helm](kubernetes-k3s-helm.md),
-   [GitOps, Argo CD et les promotions](gitops-argocd-promotions.md), puis
-   [les certificats et la sécurisation des accès](certificats-et-acces.md).
+   [GitOps, Argo CD et les promotions](gitops-argocd-promotions.md),
+   [les certificats et la sécurisation des accès](certificats-et-acces.md), puis
+   [l'observabilité avec Prometheus et Grafana](observabilite-prometheus-grafana.md).
    Les chapitres suivants seront rédigés et validés progressivement.
 3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
    parcours prévus et l'avancement de leur rédaction.
