@@ -1,0 +1,14 @@
+---
+- name: Relever les informations des VM
+  hosts: k3s
+  gather_facts: true
+  tasks:
+    - name: Afficher les informations utiles
+      ansible.builtin.debug:
+        msg:
+          - "Machine : {{ inventory_hostname }}"
+          - "Distribution : {{ ansible_facts['distribution'] }}"
+          - "Version : {{ ansible_facts['distribution_version'] }}"
+          - "Noyau : {{ ansible_facts['kernel'] }}"
+          - "Memoire en Mio : {{ ansible_facts['memtotal_mb'] }}"
+          - "Gestionnaire de services : {{ ansible_facts['service_mgr'] }}"

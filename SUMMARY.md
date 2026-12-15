@@ -19,3 +19,4 @@
 ## 2. Installer et exploiter
 
 * [Préparer les machines virtuelles Linux](preparer-vm-linux.md)
+* [Automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md)
