@@ -1,0 +1,10 @@
+all:
+  children:
+    k3s:
+      hosts:
+        serveur-k3s:
+          ansible_host: 192.0.2.10
+        agent-k3s:
+          ansible_host: 192.0.2.11
+      vars:
+        ansible_user: utilisateur_a_remplacer

@@ -40,8 +40,10 @@ d'administrer la plateforme.
 
 | Sujet | État |
 | --- | --- |
-| [Préparer et vérifier les VM Linux](preparer-vm-linux.md) | À relire |
-| Préparer l'infrastructure avec Terraform et les machines avec Ansible | À rédiger |
+| [Préparer et vérifier les VM Linux](preparer-vm-linux.md) | Validé |
+| [Automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md) | À relire |
+| Provisionner l'infrastructure avec Terraform selon le fournisseur choisi | À rédiger |
+| Préparer la configuration des machines avec Ansible | À rédiger |
 | Installer et configurer Jenkins et un registre d'images | À rédiger |
 | Installer et valider K3s, le réseau et le stockage | À rédiger |
 | Utiliser Helm pour installer et mettre à jour des composants | À rédiger |
