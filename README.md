@@ -27,7 +27,8 @@ l'environnement cible.
 3. Consulter la [feuille de route](feuille-de-route.md) pour découvrir les
    parcours prévus et l'avancement de leur rédaction.
 4. Commencer le parcours technique par la [préparation des VM Linux](preparer-vm-linux.md),
-   puis, si souhaité, [automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md).
+   puis, si souhaité, [automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md)
+   et [configurer un socle commun](configurer-socle-ansible.md).
    Pour chaque installation, vérifier les prérequis, les versions compatibles,
    les réglages à adapter et les étapes de validation.
 

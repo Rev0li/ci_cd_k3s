@@ -1,0 +1,6 @@
+---
+# Valeurs fictives a remplacer et approuver avant execution.
+socle_utilisateur: compte_a_remplacer
+socle_fuseau: Europe/Paris
+socle_paquets:
+  - curl

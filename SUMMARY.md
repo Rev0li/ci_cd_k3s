@@ -20,3 +20,4 @@
 
 * [Préparer les machines virtuelles Linux](preparer-vm-linux.md)
 * [Automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md)
+* [Configurer un socle commun avec Ansible](configurer-socle-ansible.md)
