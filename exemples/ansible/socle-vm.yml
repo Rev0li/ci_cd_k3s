@@ -1,0 +1,65 @@
+---
+- name: Configurer un socle de VM explicitement approuve
+  hosts: k3s
+  gather_facts: true
+  become: true
+  serial: 1
+  any_errors_fatal: true
+  tasks:
+    - name: Verifier les parametres et la distribution
+      ansible.builtin.assert:
+        that:
+          - ansible_facts['distribution'] == 'SLES'
+          - ansible_facts['distribution_version'] == '15.7'
+          - socle_utilisateur is defined
+          - socle_fuseau is defined
+          - socle_paquets is defined
+          - socle_utilisateur is string
+          - socle_utilisateur is match('^[a-z_][a-z0-9_-]*$')
+          - socle_utilisateur != 'root'
+          - socle_utilisateur != 'compte_a_remplacer'
+          - socle_fuseau is string
+          - socle_fuseau | length > 0
+          - socle_paquets is sequence
+          - socle_paquets is not string
+          - socle_paquets is not mapping
+          - socle_paquets | length > 0
+          - socle_paquets | select('string') | list | length == socle_paquets | length
+        fail_msg: "Verifier les valeurs de socle et la version de SLES."
+
+    - name: Creer le compte sans definir de droits ni d'acces SSH
+      ansible.builtin.user:
+        name: "{{ socle_utilisateur }}"
+        state: present
+        create_home: true
+
+    - name: Lire le fuseau horaire configure
+      ansible.builtin.command:
+        argv:
+          - timedatectl
+          - show
+          - --property=Timezone
+          - --value
+      register: fuseau_actuel
+      changed_when: false
+      check_mode: false
+
+    - name: Afficher le changement de fuseau horaire prevu
+      ansible.builtin.debug:
+        msg: "Fuseau actuel : {{ fuseau_actuel.stdout }} ; souhaite : {{ socle_fuseau }}"
+
+    - name: Appliquer le fuseau horaire approuve
+      ansible.builtin.command:
+        argv:
+          - timedatectl
+          - set-timezone
+          - "{{ socle_fuseau }}"
+      when:
+        - not ansible_check_mode
+        - fuseau_actuel.stdout != socle_fuseau
+      changed_when: true
+
+    - name: Installer les paquets approuves
+      community.general.zypper:
+        name: "{{ socle_paquets }}"
+        state: present
