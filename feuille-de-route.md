@@ -43,9 +43,9 @@ d'administrer la plateforme.
 | [Préparer et vérifier les VM Linux](preparer-vm-linux.md) | Validé |
 | [Automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md) | Validé |
 | Provisionner l'infrastructure avec Terraform selon le fournisseur choisi | À rédiger |
-| [Configurer un socle commun avec Ansible](configurer-socle-ansible.md) | À relire |
+| [Configurer un socle commun avec Ansible](configurer-socle-ansible.md) | Validé |
 | Installer et configurer Jenkins et un registre d'images | À rédiger |
-| Installer et valider K3s, le réseau et le stockage | À rédiger |
+| [Installer et valider K3s, le réseau et le stockage](installer-k3s-sles.md) | À relire |
 | Utiliser Helm pour installer et mettre à jour des composants | À rédiger |
 | Installer et configurer Argo CD et l'accès GitOps | À rédiger |
 | Configurer Vault, Keycloak, les identités et les secrets | À rédiger |
