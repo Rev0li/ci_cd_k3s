@@ -89,6 +89,41 @@ Avant de suivre les procédures à venir, inventorier :
 6. **L'exploitation :** sauvegardes, emplacement des copies, restauration
    testée, supervision et procédures de mise à jour et de retour arrière.
 
+## Dimensionner l'environnement
+
+Les exigences minimales d'un outil ne suffisent pas à dimensionner une
+plateforme : il faut partir des usages prévus. Pour un laboratoire, une
+estimation prudente suffit ; pour une cible exploitée, collecter d'abord :
+
+- le nombre d'utilisateurs, de requêtes par seconde (moyenne et pointe) et de
+  transactions simultanées ;
+- le nombre d'applications, d'environnements et de builds simultanés ;
+- la taille initiale des bases de données et leur croissance ;
+- le volume de logs par jour et la durée de conservation des logs et des
+  métriques ;
+- la disponibilité attendue, le **RTO** — durée d'interruption maximale
+  tolérée — et le **RPO** — quantité maximale de données que l'on accepte de
+  perdre, exprimée en durée.
+
+| Composant | Ce qui consomme le plus | Point d'attention |
+| --- | --- | --- |
+| Contrôleur CI | CPU et mémoire pour l'interface et l'orchestration | Ne pas le confondre avec les environnements d'exécution des builds |
+| Builds | CPU, mémoire et disque temporaires | Compilations et constructions d'images peuvent saturer une machine |
+| Outil GitOps | Faible à modéré au début | Droits sur le cluster et disponibilité à définir |
+| Applications | Requests et limits par pod | Dépend du trafic et du nombre de réplicas |
+| Base de données | CPU, mémoire, stockage rapide | Sauvegardes et restauration à prévoir dès le départ |
+| Métriques | Mémoire et disque | La rétention et le nombre de séries augmentent le stockage |
+| Logs | Disque et débit | La rétention doit être choisie explicitement |
+
+Les outils d'observabilité déployés dans le cluster consomment les ressources
+des nœuds de travail : les inclure dans le calcul. Garder une marge pour la
+croissance, la maintenance et les sauvegardes.
+
+Avec l'équipe responsable de l'infrastructure, vérifier notamment le ratio de
+**surallocation** CPU et mémoire des VM — une capacité affichée peut être
+partagée avec d'autres machines —, les possibilités d'extension, les flux
+réseau, le proxy, les certificats et les exigences de conformité.
+
 ## Sécurité et limites
 
 Ne jamais placer de secrets réels dans le code, les exemples ou les dépôts

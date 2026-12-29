@@ -97,6 +97,34 @@ que de multiplier les graphiques.
 Ces exemples ne sont pas collectés automatiquement dans tous les cas. Pour
 chaque signal, définir sa source, son responsable et la façon de le vérifier.
 
+### Moyenne ou percentile ?
+
+Une latence moyenne peut masquer les requêtes les plus lentes. Le **p95**
+— 95e percentile — est la durée sous laquelle se terminent 95 % des requêtes
+observées : il reflète l'expérience des 5 % de requêtes les plus lentes. Une
+hausse du p95 peut révéler une saturation, une contention ou un démarrage
+lent, même lorsque la moyenne reste stable. Le calcul dépend de la façon dont
+l'application ou l'outil mesure les durées et de la fenêtre de temps choisie.
+
+Les taux d'erreurs, par exemple les réponses HTTP `5xx`, et la latence p95
+sont souvent utilisés comme signaux pour décider d'un retour arrière après
+un déploiement.
+
+### Logs et traces : Loki, Alloy et Tempo
+
+Prometheus ne collecte que des métriques. D'autres outils peuvent compléter
+l'observabilité :
+
+- **Loki** stocke et permet d'interroger les logs ; un agent tel que
+  **Grafana Alloy**, généralement déployé sur chaque nœud, les collecte et les
+  envoie.
+- **Tempo** stocke les traces distribuées. Les applications doivent être
+  instrumentées pour les émettre, souvent avec OpenTelemetry.
+
+Grafana peut afficher métriques, logs et traces côte à côte. Ces outils
+consomment du stockage et des ressources selon les volumes et la rétention :
+les ajouter seulement lorsque le besoin et la capacité sont confirmés.
+
 ## Concevoir des alertes utiles
 
 Une alerte doit signaler une situation qui demande une action identifiable.

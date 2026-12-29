@@ -123,6 +123,33 @@ Les permissions de lecture et d'écriture du dépôt GitOps, ainsi que les
 droits d'Argo CD sur le cluster, doivent être limités aux besoins de chaque
 composant. Les secrets ne doivent pas être placés en clair dans Git.
 
+## Déployer sans interruption et vérifier
+
+Une synchronisation réussie signifie que les ressources ont été appliquées,
+pas que l'application rend le service attendu. Plusieurs mécanismes aident à
+limiter et détecter les problèmes :
+
+- **Mise à jour progressive** (*rolling update*) : Kubernetes remplace les
+  pods par étapes plutôt que tous en même temps. Avec au moins deux réplicas
+  et des réglages adaptés, une partie des instances continue de répondre
+  pendant la mise à jour.
+- **Sondes de santé** : une sonde de *readiness* indique si un pod peut
+  recevoir du trafic ; une sonde de *liveness* permet de redémarrer un
+  conteneur bloqué. Des sondes absentes ou mal réglées peuvent envoyer du
+  trafic vers une instance qui n'est pas prête, ou provoquer des redémarrages
+  inutiles.
+- **Tests après déploiement** : des tests rapides de bon fonctionnement
+  (*smoke tests*), puis des tests d'intégration ou de bout en bout selon les
+  besoins, vérifient le comportement réel dans l'environnement de test.
+- **Observation** : les erreurs, la latence et la consommation de ressources
+  sont comparées avant et après le changement.
+
+Une version peut être considérée comme éligible à la production lorsque les
+contrôles prévus — pipeline, analyse de qualité, sondes, tests et
+observation — sont satisfaits, puis approuvée par les personnes responsables.
+Ces étapes ne garantissent pas l'absence d'interruption : celle-ci dépend
+aussi de l'application, de ses données et de ses dépendances.
+
 ## Retour arrière et limites
 
 Un retour arrière peut consister à proposer dans Git une configuration
