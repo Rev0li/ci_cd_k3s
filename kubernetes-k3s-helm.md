@@ -108,6 +108,27 @@ mais le choix d'une distribution et de sa configuration dépend notamment de
 la disponibilité attendue, du stockage, des sauvegardes, du support et des
 contraintes de l'organisation.
 
+### Modules noyau et conteneurs
+
+Le noyau Linux peut charger des modules pour ajouter des fonctions. `modprobe`
+charge un module pour la session en cours ; une configuration du système peut
+demander son chargement au démarrage, après un redémarrage.
+
+Deux exemples aident à comprendre les prérequis d'un nœud Kubernetes :
+
+- **`overlay`** fournit OverlayFS, qui peut présenter les couches d'une image
+  de conteneur comme un système de fichiers unifié, avec une couche distincte
+  pour les changements du conteneur. Le moteur de conteneurs peut ainsi
+  exploiter le stockage en couches des images.
+- **`br_netfilter`** permet au trafic traversant les bridges Linux d'être
+  traité par les hooks Netfilter, utilisés par les règles réseau Linux.
+
+Leur présence et leur chargement requis dépendent du noyau, de la distribution
+et du plugin réseau. Charger `br_netfilter` ne crée pas de règles de pare-feu
+et ne garantit pas, à lui seul, l'application des NetworkPolicies : cela
+dépend aussi du plugin réseau et de sa configuration. Vérifier les prérequis
+de la distribution et de la configuration Kubernetes retenues.
+
 ## Qu'apporte Helm ?
 
 **Helm** aide à préparer et gérer des applications Kubernetes à partir de

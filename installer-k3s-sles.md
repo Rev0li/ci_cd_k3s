@@ -40,6 +40,9 @@ générique n'a pas encore été exécutée de bout en bout.
 K3s a des exigences minimales, mais celles-ci ne dimensionnent pas les
 applications du cluster. Vérifier les recommandations officielles et
 dimensionner selon les workloads réellement prévus.
+La préparation des VM doit aussi tenir compte des prérequis du noyau et du
+plugin réseau ; voir les
+[notions sur les modules noyau](kubernetes-k3s-helm.md#modules-noyau-et-conteneurs).
 
 ## 2. Définir les flux réseau
 
