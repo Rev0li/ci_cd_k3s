@@ -50,7 +50,8 @@ d'administrer la plateforme.
 | Installer et configurer Argo CD et l'accès GitOps | À rédiger |
 | Configurer Vault, Keycloak, les identités et les secrets | À rédiger |
 | Gérer les certificats avec cert-manager et une autorité de certification | À rédiger |
-| Installer Prometheus et Grafana, configurer tableaux de bord et alertes | À rédiger |
+| [Installer Prometheus et vérifier la collecte](installer-prometheus.md) | À relire |
+| Installer Grafana, configurer tableaux de bord et alertes | À rédiger |
 | Sauvegarder, restaurer, mettre à jour et diagnostiquer la plateforme | À rédiger |
 
 ## 3. Développer et déployer

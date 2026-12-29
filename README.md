@@ -29,7 +29,8 @@ l'environnement cible.
 4. Commencer le parcours technique par la [préparation des VM Linux](preparer-vm-linux.md),
    puis, si souhaité, [automatiser les premières vérifications avec Ansible](automatiser-verifications-ansible.md)
    et [configurer un socle commun](configurer-socle-ansible.md), avant
-   [d'installer et valider K3s sur SLES](installer-k3s-sles.md).
+   [d'installer et valider K3s sur SLES](installer-k3s-sles.md), puis
+   [d'installer Prometheus et vérifier la collecte](installer-prometheus.md).
    Pour chaque installation, vérifier les prérequis, les versions compatibles,
    les réglages à adapter et les étapes de validation.
 
