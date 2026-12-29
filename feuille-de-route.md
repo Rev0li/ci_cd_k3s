@@ -46,11 +46,11 @@ d'administrer la plateforme.
 | [Configurer un socle commun avec Ansible](configurer-socle-ansible.md) | Validé |
 | Installer et configurer Jenkins et un registre d'images | À rédiger |
 | [Installer et valider K3s, le réseau et le stockage](installer-k3s-sles.md) | À relire |
-| [Utiliser Helm pour installer et mettre à jour des composants](utiliser-helm.md) | À relire |
+| [Utiliser Helm pour installer et mettre à jour des composants](utiliser-helm.md) | Validé |
 | Installer et configurer Argo CD et l'accès GitOps | À rédiger |
 | Configurer Vault, Keycloak, les identités et les secrets | À rédiger |
 | Gérer les certificats avec cert-manager et une autorité de certification | À rédiger |
-| [Installer Prometheus et vérifier la collecte](installer-prometheus.md) | À relire |
+| [Installer Prometheus et vérifier la collecte](installer-prometheus.md) | Validé |
 | Installer Grafana, configurer tableaux de bord et alertes | À rédiger |
 | Sauvegarder, restaurer, mettre à jour et diagnostiquer la plateforme | À rédiger |
 

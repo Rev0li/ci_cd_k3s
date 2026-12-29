@@ -13,7 +13,7 @@ composants de la plateforme sont ensuite déclarés dans Git et appliqués par
 Argo CD : Helm sert alors surtout à **examiner et rendre** les charts, comme
 dans [Installer Prometheus](installer-prometheus.md).
 
-**Statut :** procédure à relire. Les commandes ont été vérifiées avec
+**Statut :** procédure relue et validée. Les commandes ont été vérifiées avec
 Helm `4.3.1` ; elles n'ont pas été exécutées de bout en bout dans le cadre de
 ce guide générique.
 

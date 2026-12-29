@@ -16,10 +16,10 @@ Grafana, Alertmanager et les alertes sont volontairement désactivés à ce
 stade : ils feront l'objet d'une étape distincte, une fois la collecte
 validée.
 
-**Statut :** procédure à relire. Elle s'appuie sur une installation réalisée
-dans un POC ; les valeurs d'exemple ci-dessous ont été vérifiées par un rendu
-local du chart `92.18.0`, mais cette version générique n'a pas été exécutée
-de bout en bout.
+**Statut :** procédure relue et validée. Elle s'appuie sur une installation
+réalisée dans un POC ; les valeurs d'exemple ci-dessous ont été vérifiées par
+un rendu local du chart `92.18.0`, mais cette version générique n'a pas été
+exécutée de bout en bout.
 
 ## 1. Prérequis
 
