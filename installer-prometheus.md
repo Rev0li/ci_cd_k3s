@@ -9,7 +9,8 @@ application.
 
 Elle suppose un cluster K3s fonctionnel — voir
 [Installer et valider K3s sur SLES](installer-k3s-sles.md) — et une instance
-Argo CD capable de lire le dépôt GitOps. Les notions sont présentées dans
+Argo CD capable de lire le dépôt GitOps — voir
+[Installer Argo CD](installer-argocd.md). Les notions sont présentées dans
 [Observabilité : Prometheus et Grafana](observabilite-prometheus-grafana.md).
 
 Grafana, Alertmanager et les alertes sont volontairement désactivés à ce
