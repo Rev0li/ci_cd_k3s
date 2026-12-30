@@ -194,7 +194,10 @@ Supprimer ensuite les fichiers temporaires.
 ## 7. Déclarer l'Application Argo CD
 
 Exemple de manifeste à placer dans le dépôt GitOps, à l'emplacement utilisé
-pour les autres Applications :
+pour les autres Applications. Les valeurs y sont intégrées pour rester lisibles
+dans ce guide ; avec l'organisation décrite dans
+[Gérer la plateforme en GitOps](plateforme-gitops.md#5-déclarer-un-composant),
+elles sont placées dans un fichier de valeurs séparé :
 
 ```yaml
 apiVersion: argoproj.io/v1alpha1

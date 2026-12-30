@@ -412,6 +412,12 @@ le lire dans `argocd-secret` grâce à une référence de la forme
 `$nom.de.la.cle`, ce Secret étant alimenté par le gestionnaire de secrets.
 Conserver un compte `admin` de secours fonctionnel avant d'activer le SSO.
 
+## Étape suivante
+
+Avant d'installer d'autres composants, organiser leur déclaration dans Git :
+voir [Gérer les composants de la plateforme en GitOps](plateforme-gitops.md).
+Les installer d'abord à la main avec Helm obligerait à les reprendre ensuite.
+
 ## Problèmes courants
 
 | Symptôme | Piste |

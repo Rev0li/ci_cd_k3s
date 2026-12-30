@@ -24,4 +24,5 @@
 * [Installer et valider K3s sur SLES](installer-k3s-sles.md)
 * [Utiliser Helm pour installer et mettre à jour des composants](utiliser-helm.md)
 * [Installer Argo CD et configurer l'accès GitOps](installer-argocd.md)
+* [Gérer les composants de la plateforme en GitOps](plateforme-gitops.md)
 * [Installer Prometheus et vérifier la collecte](installer-prometheus.md)

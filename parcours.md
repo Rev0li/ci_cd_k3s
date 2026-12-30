@@ -47,6 +47,10 @@ Installer Helm et Argo CD, préparer les accès aux dépôts et configurer une
 première synchronisation. Expliquer comment les manifests et les valeurs
 propres aux environnements sont organisés, par exemple avec Kustomize.
 
+Dès qu'Argo CD fonctionne, [déclarer les composants de la plateforme dans
+Git](plateforme-gitops.md) : les étapes suivantes — supervision, secrets,
+certificats — sont alors installées par Argo CD plutôt qu'à la main.
+
 ## 7. [Déployer une application et gérer les promotions](gitops-argocd-promotions.md)
 
 Relier la construction de l'image, la mise à jour du dépôt GitOps et la

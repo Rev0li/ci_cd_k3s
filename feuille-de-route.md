@@ -48,6 +48,7 @@ d'administrer la plateforme.
 | [Installer et valider K3s, le réseau et le stockage](installer-k3s-sles.md) | À relire |
 | [Utiliser Helm pour installer et mettre à jour des composants](utiliser-helm.md) | Validé |
 | [Installer Argo CD et configurer l'accès GitOps](installer-argocd.md) | À relire |
+| [Gérer les composants de la plateforme en GitOps et reconstruire le cluster](plateforme-gitops.md) | À relire |
 | Configurer Vault, Keycloak, les identités et les secrets | À rédiger |
 | Gérer les certificats avec cert-manager et une autorité de certification | À rédiger |
 | [Installer Prometheus et vérifier la collecte](installer-prometheus.md) | Validé |
